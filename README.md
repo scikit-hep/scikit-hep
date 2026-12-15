@@ -80,7 +80,6 @@ Scikit-HEP package version and dependencies:
         awkward: 2.8.1
 boost_histogram: 1.5.0
   decaylanguage: 0.18.6
-       hepstats: 0.9.2
        hepunits: 2.3.5
            hist: 2.8.0
      histoprint: 2.6.0
