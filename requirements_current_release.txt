@@ -1,6 +1,5 @@
 awkward
 decaylanguage
-hepstats
 hepunits
 hist
 histoprint
