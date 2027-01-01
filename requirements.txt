@@ -1,4 +1,4 @@
-awkward~=2.15.0
+awkward~=2.16.0
 decaylanguage~=1.1.0
 hepunits~=2.4.0
 hist~=2.12.0
